@@ -1,16 +1,16 @@
-## Hi there 👋
+# LinYI
 
-<!--
-**aaalsyaaaa727-max/aaalsyaaaa727-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building local-first tools for AI agents — receipts, replays, and workflows you can actually review.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[agent-receipt](https://github.com/aaalsyaaaa727-max/agent-receipt)** — Local-first PR receipts, interactive offline HTML replays, and bloat/secret hygiene for Claude Code & Codex CLI. Zero dependencies, zero telemetry, fail-closed redaction.
+- **[agent-harness](https://github.com/aaalsyaaaa727-max/agent-harness)** — A deterministic local foundation for agent workflows: layered memory, skills, and idea-to-ship delivery.
+
+## Focus
+
+- AI agent tooling and developer experience
+- Offline-first, privacy-respecting software
+- TypeScript · Node.js · Python
+
+> Ship small, verify everything, keep the receipt.

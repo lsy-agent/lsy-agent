@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="1200" height="168" role="img">
+<rect width="1200" height="168" fill="#FAF7F2"/>
+<line x1="80" y1="36" x2="1120" y2="36" stroke="#A79C8D" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="6s" repeatCount="indefinite"/></line><text x="600" y="94" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="600" fill="#141414" text-anchor="middle" >还在学，慢慢做。  Still learning, still shipping.</text><text x="600" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D97706" text-anchor="middle" letter-spacing="2" >github.com/lsy-agent</text>
+</svg>

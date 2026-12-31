@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.cc {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="530px" fill="#f6f8fa" rx="15"/>
+<text x="12" y="28" fill="#24292f" class="ascii" font-size="13px">
+<tspan x="8" y="24.0">        ..::---==+++++=++##%%%%%%%%%%%***#**++==========---:::..</tspan>
+<tspan x="8" y="37.8">       ....:::-----::=#%%%%%%%%%%%%%%%%%%%%%%%%#+-..........</tspan>
+<tspan x="8" y="51.6">      ...::::----:-*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+. .</tspan>
+<tspan x="8" y="65.4">    ....::::::::+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###+.    ....</tspan>
+<tspan x="8" y="79.2">   ...::::::::=%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###=.</tspan>
+<tspan x="8" y="93.0">  ...::::::::*%%%%%%%%%%%%%%%%%%%%%%%%%###%%%%%%%%%%%####:    ..::::...</tspan>
+<tspan x="8" y="106.8"> ...::::::.-%%%%%%%%%%%%%%%%%%%%%%#####***#%%%%%%%%%%%##*#=::----=---::.</tspan>
+<tspan x="8" y="120.6">...::::::.=%#%%%%%%%%%%%%%%%%%%###*********##%%%%%%%%%%##*#*========--::</tspan>
+<tspan x="8" y="134.4">..::::::.=%%%%%%%%%%%%%%%%%%%###**+++++++++**#%%%%%%%%%%##***========--:</tspan>
+<tspan x="8" y="148.2">.::::::.:%%%%%%%#%%%%%%%%%%###*+++++++++++++**#%%%%%%%%%%##*#*=====++=--</tspan>
+<tspan x="8" y="162.0">.:::..  #%%%%%#%%%%%%%#%###**+++==========+++**#%%%%%%%%%%%#*#*========-</tspan>
+<tspan x="8" y="175.8">..::::.+%%%%%##%%%%######*+++==============+++**#%%%%%%%%%####%+=======-</tspan>
+<tspan x="8" y="189.6">:::::..@%%%#%%%%%###**********+============++**##%%%%%%%%%%%##%#-======-</tspan>
+<tspan x="8" y="203.4">::::::*%%%%%%%%#+#*++++++++++++++======++******####%%%%%%%%%%%%%-======-</tspan>
+<tspan x="8" y="217.2">-=====%%%%%%@@@%**+++**++****+==-*++***#*+=++++++**#%%%%%%%%%%%%+-=-===-</tspan>
+<tspan x="8" y="231.0">-====+%%%%@@@@@**++++++++**##++=-#++++##+*#%#%#*#***#%%%%%%%%%%%#-------</tspan>
+<tspan x="8" y="244.8">+++++#%%%@@@@@@*=*--+===--------+#===+%*+********#***#%%@@@@@%%%%:------</tspan>
+<tspan x="8" y="258.6">+**++#%%@@@@@@@+--=-=----------+*=--=+*%*++====+++++*##@@@@@@@%%%*------</tspan>
+<tspan x="8" y="272.4">=+*+=#%%%@@@@@@=:-:-====---===+=----=**#*+=======+++*#@@@@@@%@%@@#*-----</tspan>
+<tspan x="8" y="286.2">=+*+=*%@%@@@@@@=::::::::---===::-:--=++**=======++***%@@@@@@%@@@@%+-----</tspan>
+<tspan x="8" y="300.0">=+*==+%%%@@@@@@+:-:::::::-------=--=*#=+*+::-==++++**@@@@@@@@@@@@#------</tspan>
+<tspan x="8" y="313.8">=+*===*@%%@@@@@@=--==-:::-::------=:=+==-------==++*@@@@@@@@%@@@@=------</tspan>
+<tspan x="8" y="327.6">-+*====%%%%@@@@@@*-----::-=+=========+====-=-===++#@@@@@@@@@%@@@+-:#%%%#</tspan>
+<tspan x="8" y="341.4">-=+====*%%%%@@@@@@@*=---=-::-==+***#*####--===**##@@@@@@@@@%%@%@=::%@@#=</tspan>
+<tspan x="8" y="355.2">-=+====+#%%%%@@@@@@@@=:--=::---==++++++===++++***%@@@@@@@@@@%@%#--:#@@#=</tspan>
+<tspan x="8" y="369.0">:======+%%%%%@@@@@@@@%.::-=:--------=====--=++*%@@@@@@@@@@@@%@%+:-:*@%*-</tspan>
+<tspan x="8" y="382.8">:--==+*+#%%@%@@@@@@@@@.::---------------==++*%@@@@@@@@@@@@@@%@@#+=-+%#*:</tspan>
+<tspan x="8" y="396.6">::-=***#*%%%@@@@%@@@@%.::----::::::::::-+*%@@@@@@@@@@@@@@@@@%@@%#*-+#*+:</tspan>
+<tspan x="8" y="410.4">.--=++:*#%@%@@%@%%@@@%.::---::::::::-:-=***#@@@@@@@@@@@@@@@%@@@@+#*=*+=:</tspan>
+<tspan x="8" y="424.2">..::=+=#%%@%@@@@@%@@%:.::::::::::::---======%@@@@@@@@@@@@@@%@@@@@+==--:.</tspan>
+<tspan x="8" y="438.0">  .::==*%%%%@%%@%%@@* .......:::::---===++=*%@@@@@@@%@%@@@@%@@@%=+==-::</tspan>
+<tspan x="8" y="451.8">   ...:*##%@%%@%%@@@:............:-==+++++++*@@@@@@@%@%@@@%%@@@%+=-::..</tspan>
+<tspan x="8" y="465.6">    .:-=+*#%%%%%@@@# .........::.:.::-=+*+**+@@@@@@@%%%@@%%%@%#*==::.</tspan>
+<tspan x="8" y="479.4">     .:-=++*##%%@@@...........::::-:-----+**@@@@@@@@%#%%@%%###*+--..</tspan>
+<tspan x="8" y="493.2">      .::-==+*#%@@= .........:::::------=-=@@@@@@@@@%#%@%%#**+=-:..</tspan>
+<tspan x="8" y="507.0">        ..:-==---= .......::::::::::---==%@%@@@@@@@@@####*+==-::</tspan>
+</text>
+<text x="390" y="30" fill="#24292f">
+<tspan x="390" y="30"><tspan class="key">lsy@agent</tspan></tspan>
+<tspan x="390" y="50">----------------------------------------------------------------</tspan>
+<tspan x="390" y="70"><tspan class="key">OS</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">iOS, Linux</tspan></tspan>
+<tspan x="390" y="90"><tspan class="key">Uptime</tspan><tspan class="cc"> ....................................... </tspan><tspan class="value">52 days on GitHub</tspan></tspan>
+<tspan x="390" y="110"><tspan class="key">Host</tspan><tspan class="cc"> ................................ </tspan><tspan class="value">local-first AI agent tools</tspan></tspan>
+<tspan x="390" y="130"><tspan class="key">Kernel</tspan><tspan class="cc"> ........................................... </tspan><tspan class="value">agent-harness</tspan></tspan>
+<tspan x="390" y="150"><tspan class="key">IDE</tspan><tspan class="cc"> ....................................................... </tspan><tspan class="value">Muse</tspan></tspan>
+<tspan x="390" y="190"><tspan class="key">Languages.Programming</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">TypeScript, Python</tspan></tspan>
+<tspan x="390" y="210"><tspan class="key">Languages.Computer</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">HTML, CSS, JSON, YAML</tspan></tspan>
+<tspan x="390" y="230"><tspan class="key">Languages.Real</tspan><tspan class="cc"> ................................ </tspan><tspan class="value">Chinese, English</tspan></tspan>
+<tspan x="390" y="270"><tspan class="key">Projects</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">agent-receipt, agent-harness</tspan></tspan>
+<tspan x="390" y="290"><tspan class="key">Focus</tspan><tspan class="cc"> ........................... </tspan><tspan class="value">AI agents, CLI tools, AI video</tspan></tspan>
+<tspan x="390" y="310"><tspan class="key">Hobbies</tspan><tspan class="cc"> ........................... </tspan><tspan class="value">agent workflows, short films</tspan></tspan>
+<tspan x="390" y="330">- <tspan class="key">Contact</tspan> ------------------------------------------------------</tspan>
+<tspan x="390" y="350"><tspan class="key">GitHub</tspan><tspan class="cc"> .................................... </tspan><tspan class="value">github.com/lsy-agent</tspan></tspan>
+<tspan x="390" y="370">- <tspan class="key">GitHub Stats</tspan> -------------------------------------------------</tspan>
+<tspan x="390" y="390"><tspan class="key">Repos</tspan>: <tspan class="value">3</tspan><tspan class="cc"> .............................................. </tspan><tspan class="key">Stars</tspan>: <tspan class="value">5</tspan></tspan>
+<tspan x="390" y="410"><tspan class="key">Commits</tspan>: <tspan class="value">27</tspan><tspan class="cc"> ....................................... </tspan><tspan class="key">Followers</tspan>: <tspan class="value">1</tspan></tspan>
+<tspan x="390" y="430"><tspan class="key">Lines of Code on GitHub</tspan><tspan class="cc"> ................................. </tspan><tspan class="value">32,308</tspan></tspan>
+<tspan x="390" y="470"><tspan class="value">ship small, verify everything, keep the receipt.</tspan></tspan>
+</text>
+</svg>

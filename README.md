@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lsy-agent/lsy-agent/main/dark_mode.svg">
-    <img alt="LSY — neofetch profile card" src="https://raw.githubusercontent.com/lsy-agent/lsy-agent/main/light_mode.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lsy-agent/lsy-agent/main/header-dark.svg">
+    <img alt="LSY — profile header" src="https://raw.githubusercontent.com/lsy-agent/lsy-agent/main/header-light.svg" width="100%">
   </picture>
 </p>
 
